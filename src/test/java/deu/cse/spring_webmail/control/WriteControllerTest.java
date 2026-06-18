@@ -64,7 +64,7 @@ class WriteControllerTest {
     }
 
     @Test
-    @DisplayName("🚨 임시저장 실패: 세션에 로그인 정보(userid)가 없을 때 조기 종료 후 'fail' 반환")
+    @DisplayName("임시저장 실패: 세션에 로그인 정보(userid)가 없을 때 조기 종료 후 'fail' 반환")
     void autoSave_Fail_NoSession() {
         when(session.getAttribute("userid")).thenReturn(null);
 
